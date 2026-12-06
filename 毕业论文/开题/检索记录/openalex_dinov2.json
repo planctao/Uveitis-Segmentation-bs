@@ -1,0 +1,3458 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 16615,
+    "db_response_time_ms": 343,
+    "page": 1,
+    "per_page": 2,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with DINOv2 in the title, abstract, or full text",
+      "x_new_oql": "get works with DINOv2 in the title, abstract, or full text",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "DINOv2",
+            "operator": "has"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:DINOv2&per_page=2",
+      "order": "best matches first",
+      "order_default": true
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W7161027020",
+      "doi": "https://doi.org/10.5281/zenodo.20162040",
+      "title": "AI-for-RNA-Biology/dinov2: dinov2",
+      "display_name": "AI-for-RNA-Biology/dinov2: dinov2",
+      "alternate_titles": [],
+      "relevance_score": 163.10919,
+      "publication_year": 2026,
+      "publication_date": "2026-05-13",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W7161027020",
+        "doi": "https://doi.org/10.5281/zenodo.20162040"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.5281/zenodo.20162040",
+        "doi": "https://doi.org/10.5281/zenodo.20162040",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.5281/zenodo.20162040",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306400562",
+          "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I67311998",
+          "host_organization_name": "European Organization for Nuclear Research",
+          "host_organization_lineage": [
+            "https://openalex.org/I67311998"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "Software"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W7161027020"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "software",
+      "is_traditional": false,
+      "indexed_in": [
+        "datacite"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://doi.org/10.5281/zenodo.20162040",
+        "any_repository_has_fulltext": true
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5067188801",
+            "display_name": "Patrick Labatut",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210114444",
+              "display_name": "Meta (United States)",
+              "ror": "https://ror.org/01zbnvs85",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210114444"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Patrick Labatut",
+          "raw_affiliation_strings": [
+            "Facebook"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Facebook",
+              "institution_ids": [
+                "https://openalex.org/I4210114444"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5136010683",
+            "display_name": "Lena Loye",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Lena Loye",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5136055965",
+            "display_name": "qasfb",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "qasfb",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5136045012",
+            "display_name": "Leonid Ganeline",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Leonid Ganeline",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5136087924",
+            "display_name": "lisafournier",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "lisafournier",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5136012696",
+            "display_name": "Alexander Seiler",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Alexander Seiler",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5136034937",
+            "display_name": "Aryan Utkarsh",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Aryan Utkarsh",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": null,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 0,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": null,
+      "cited_by_percentile_year": null,
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10862",
+        "display_name": "AI in cancer detection",
+        "score": 0.9872999787330627,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1702",
+          "display_name": "Artificial Intelligence"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/17",
+          "display_name": "Computer Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10862",
+          "display_name": "AI in cancer detection",
+          "score": 0.9872999787330627,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1702",
+            "display_name": "Artificial Intelligence"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12422",
+          "display_name": "Radiomics and Machine Learning in Medical Imaging",
+          "score": 0.004100000020116568,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2741",
+            "display_name": "Radiology, Nuclear Medicine and Imaging"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/27",
+            "display_name": "Medicine"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/4",
+            "display_name": "Health Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11636",
+          "display_name": "Artificial Intelligence in Healthcare and Education",
+          "score": 0.0013000000035390258,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2718",
+            "display_name": "Health Informatics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/27",
+            "display_name": "Medicine"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/4",
+            "display_name": "Health Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/dinov2",
+          "display_name": "DINOv2",
+          "score": 0.9160000085830688
+        },
+        {
+          "id": "https://openalex.org/keywords/vision-transformer",
+          "display_name": "vision transformer",
+          "score": 0.718999981880188
+        },
+        {
+          "id": "https://openalex.org/keywords/pretraining",
+          "display_name": "pre-training",
+          "score": 0.7350000143051147
+        },
+        {
+          "id": "https://openalex.org/keywords/pathology-foundation-models",
+          "display_name": "pathology foundation models",
+          "score": 0.9589999914169312
+        },
+        {
+          "id": "https://openalex.org/keywords/reskilling",
+          "display_name": "retraining",
+          "score": 0.6620000004768372
+        },
+        {
+          "id": "https://openalex.org/keywords/rna-biology",
+          "display_name": "RNA biology",
+          "score": 0.5139999985694885
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C41008148",
+          "wikidata": "https://www.wikidata.org/wiki/Q21198",
+          "display_name": "Computer science",
+          "level": 0,
+          "score": 0.4325999915599823
+        },
+        {
+          "id": "https://openalex.org/C2776760102",
+          "wikidata": "https://www.wikidata.org/wiki/Q5139990",
+          "display_name": "Code (set theory)",
+          "level": 3,
+          "score": 0.33009999990463257
+        },
+        {
+          "id": "https://openalex.org/C98045186",
+          "wikidata": "https://www.wikidata.org/wiki/Q205663",
+          "display_name": "Process (computing)",
+          "level": 2,
+          "score": 0.28999999165534973
+        },
+        {
+          "id": "https://openalex.org/C2780966255",
+          "wikidata": "https://www.wikidata.org/wiki/Q5474306",
+          "display_name": "Foundation (evidence)",
+          "level": 2,
+          "score": 0.2827000021934509
+        },
+        {
+          "id": "https://openalex.org/C2778751112",
+          "wikidata": "https://www.wikidata.org/wiki/Q835016",
+          "display_name": "Window (computing)",
+          "level": 2,
+          "score": 0.25060001015663147
+        },
+        {
+          "id": "https://openalex.org/C154945302",
+          "wikidata": "https://www.wikidata.org/wiki/Q11660",
+          "display_name": "Artificial intelligence",
+          "level": 1,
+          "score": 0.24799999594688416
+        },
+        {
+          "id": "https://openalex.org/C2776207758",
+          "wikidata": "https://www.wikidata.org/wiki/Q5303302",
+          "display_name": "Downstream (manufacturing)",
+          "level": 2,
+          "score": 0.2425999939441681
+        },
+        {
+          "id": "https://openalex.org/C127413603",
+          "wikidata": "https://www.wikidata.org/wiki/Q11023",
+          "display_name": "Engineering",
+          "level": 0,
+          "score": 0.23579999804496765
+        },
+        {
+          "id": "https://openalex.org/C2778775528",
+          "wikidata": "https://www.wikidata.org/wiki/Q5135432",
+          "display_name": "Closing (real estate)",
+          "level": 2,
+          "score": 0.23190000653266907
+        },
+        {
+          "id": "https://openalex.org/C40523978",
+          "wikidata": "https://www.wikidata.org/wiki/Q14675",
+          "display_name": "Fork (system call)",
+          "level": 2,
+          "score": 0.20880000293254852
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "doi:10.5281/zenodo.20162040",
+          "doi": "https://doi.org/10.5281/zenodo.20162040",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.5281/zenodo.20162040",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306400562",
+            "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I67311998",
+            "host_organization_name": "European Organization for Nuclear Research",
+            "host_organization_lineage": [
+              "https://openalex.org/I67311998"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "Software"
+        },
+        {
+          "id": "doi:10.5281/zenodo.20162041",
+          "doi": "https://doi.org/10.5281/zenodo.20162041",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.5281/zenodo.20162041",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306400562",
+            "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I67311998",
+            "host_organization_name": "European Organization for Nuclear Research",
+            "host_organization_lineage": [
+              "https://openalex.org/I67311998"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "Software"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.5281/zenodo.20162040",
+        "doi": "https://doi.org/10.5281/zenodo.20162040",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.5281/zenodo.20162040",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306400562",
+          "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I67311998",
+          "host_organization_name": "European Organization for Nuclear Research",
+          "host_organization_lineage": [
+            "https://openalex.org/I67311998"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "Software"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W7140138920",
+        "https://openalex.org/W7160982885",
+        "https://openalex.org/W6893261667",
+        "https://openalex.org/W6911148003",
+        "https://openalex.org/W7165480647",
+        "https://openalex.org/W7213612406",
+        "https://openalex.org/W4403666705",
+        "https://openalex.org/W6902261586",
+        "https://openalex.org/W7212024741",
+        "https://openalex.org/W7204804916"
+      ],
+      "abstract_inverted_index": {
+        "This": [
+          0
+        ],
+        "is": [
+          1,
+          28
+        ],
+        "a": [
+          2,
+          31
+        ],
+        "fork": [
+          3
+        ],
+        "from": [
+          4
+        ],
+        "DinoV2": [
+          5
+        ],
+        "original": [
+          6
+        ],
+        "repository.": [
+          7,
+          50
+        ],
+        "It": [
+          8
+        ],
+        "has": [
+          9
+        ],
+        "been": [
+          10
+        ],
+        "adapted": [
+          11
+        ],
+        "to": [
+          12
+        ],
+        "facilitate": [
+          13
+        ],
+        "extended": [
+          14
+        ],
+        "pre-training": [
+          15
+        ],
+        "of": [
+          16,
+          33
+        ],
+        "pathology": [
+          17
+        ],
+        "foundation": [
+          18
+        ],
+        "models": [
+          19
+        ],
+        "using": [
+          20
+        ],
+        "ExPLoRA": [
+          21
+        ],
+        "or": [
+          22
+        ],
+        "fully": [
+          23
+        ],
+        "retraining": [
+          24
+        ],
+        "the": [
+          25,
+          34,
+          48
+        ],
+        "model,": [
+          26
+        ],
+        "and": [
+          27,
+          41
+        ],
+        "used": [
+          29
+        ],
+        "as": [
+          30
+        ],
+        "submodule": [
+          32
+        ],
+        "TumorArchetype_FM": [
+          35
+        ],
+        "project.": [
+          36
+        ],
+        "All": [
+          37
+        ],
+        "experiment": [
+          38
+        ],
+        "configuration": [
+          39
+        ],
+        "files": [
+          40
+        ],
+        "downstream": [
+          42
+        ],
+        "analysis": [
+          43
+        ],
+        "code": [
+          44
+        ],
+        "are": [
+          45
+        ],
+        "located": [
+          46
+        ],
+        "in": [
+          47
+        ],
+        "parent": [
+          49
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7161027020",
+      "counts_by_year": [],
+      "updated_date": "2026-11-17T12:49:18.490984",
+      "created_date": "2026-05-14T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4366208220",
+      "doi": "https://doi.org/10.48550/arxiv.2304.07193",
+      "title": "DINOv2: Learning Robust Visual Features without Supervision",
+      "display_name": "DINOv2: Learning Robust Visual Features without Supervision",
+      "alternate_titles": [],
+      "relevance_score": 159.20764,
+      "publication_year": 2024,
+      "publication_date": "2024-01-01",
+      "publication_date_precision": "month",
+      "ids": {
+        "openalex": "https://openalex.org/W4366208220",
+        "doi": "https://doi.org/10.48550/arxiv.2304.07193",
+        "arxiv": "https://arxiv.org/abs/2304.07193"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "pmh:oai:jmlr.org:tmlr/a68SUt6zFt",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://openreview.net/pdf?id=a68SUt6zFt",
+        "pdf_url": "https://openreview.net/pdf?id=a68SUt6zFt",
+        "source": {
+          "id": "https://openalex.org/S4393919742",
+          "display_name": "Transactions on machine learning research",
+          "issn_l": "2835-8856",
+          "issn": [
+            "2835-8856"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "doaj",
+            "jufo-1",
+            "norway-1",
+            "oarl",
+            "vabb-shw"
+          ],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Transactions on Machine Learning Research",
+        "raw_type": "info:eu-repo/semantics/article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4366208220"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "arxiv",
+        "datacite"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://openreview.net/pdf?id=a68SUt6zFt",
+        "any_repository_has_fulltext": true
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5033265682",
+            "display_name": "Maxime Oquab",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Oquab, Maxime",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5076163068",
+            "display_name": "Timothée Darcet",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Darcet, Timothée",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5015776030",
+            "display_name": "Théo Moutakanni",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0000-2681-5169",
+            "observed_orcids": [
+              "https://orcid.org/0009-0000-2681-5169"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Moutakanni, Théo",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5109581894",
+            "display_name": "Huy V. Vo",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Vo, Huy",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5072207220",
+            "display_name": "Marc Szafraniec",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Szafraniec, Marc",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5015609539",
+            "display_name": "Vasil Khalidov",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Khalidov, Vasil",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5088495817",
+            "display_name": "Pierre Fernandez",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0008-4450-1671",
+            "observed_orcids": [
+              "https://orcid.org/0009-0008-4450-1671"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Fernandez, Pierre",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5063864170",
+            "display_name": "Daniel Haziza",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7316-6410",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7316-6410"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Haziza, Daniel",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5032569443",
+            "display_name": "Francisco Massa",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0697-6664",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0697-6664"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Massa, Francisco",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5083505661",
+            "display_name": "Alaaeldin El-Nouby",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "El-Nouby, Alaaeldin",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5006611401",
+            "display_name": "Mahmoud Assran",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9159-8447",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9159-8447"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Assran, Mahmoud",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5057065873",
+            "display_name": "Nicolas Ballas",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ballas, Nicolas",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5022540761",
+            "display_name": "Wojciech Galuba",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Galuba, Wojciech",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5017248470",
+            "display_name": "Russell Howes",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Howes, Russell",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5063149046",
+            "display_name": "Po-Yao Huang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3319-5145",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3319-5145"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Huang, Po-Yao",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5029566548",
+            "display_name": "Shang-Wen Daniel Li",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0656-9874",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0656-9874"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Li, Shang-Wen",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5000623592",
+            "display_name": "Ishan Misra",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7708-7261",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7708-7261"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Misra, Ishan",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5089819604",
+            "display_name": "Michael Rabbat",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0536-7904",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0536-7904"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Rabbat, Michael",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5102320649",
+            "display_name": "Vasu Sharma",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0006-4348-7412",
+            "observed_orcids": [
+              "https://orcid.org/0009-0006-4348-7412"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sharma, Vasu",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5041907084",
+            "display_name": "Gabriel Synnaeve",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1715-3356",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1715-3356"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Synnaeve, Gabriel",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101882561",
+            "display_name": "Hu Xu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3436-2600",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3436-2600"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Xu, Hu",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5111802678",
+            "display_name": "Hervé Jeǵou",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jegou, Hervé",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5062817741",
+            "display_name": "Julien Mairal",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6991-2110",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6991-2110"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mairal, Julien",
+          "raw_affiliation_strings": [
+            "Inria"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Inria",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5067188801",
+            "display_name": "Patrick Labatut",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Labatut, Patrick",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5107859338",
+            "display_name": "Armand Joulin",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Joulin, Armand",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5035420035",
+            "display_name": "Piotr Bojanowski",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8098-5900",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8098-5900"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du numérique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I277688954",
+              "display_name": "Université Paris-Saclay",
+              "ror": "https://ror.org/03xjwb503",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I277688954"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Bojanowski, Piotr",
+          "raw_affiliation_strings": [
+            "Meta AI Research",
+            "co-affiliation with Université Paris Saclay. Alaaeldin",
+            "Inria. Théo Moutakanni has"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Meta AI Research",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "co-affiliation with Université Paris Saclay. Alaaeldin",
+              "institution_ids": [
+                "https://openalex.org/I277688954"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria. Théo Moutakanni has",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 2,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 1178.7508,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 15324,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 1.0,
+        "is_in_top_1_percent": true,
+        "is_in_top_10_percent": true
+      },
+      "cited_by_percentile_year": {
+        "min": 99,
+        "max": 100
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T11307",
+        "display_name": "Domain Adaptation and Few-Shot Learning",
+        "score": 0.8276000022888184,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1702",
+          "display_name": "Artificial Intelligence"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/17",
+          "display_name": "Computer Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T11307",
+          "display_name": "Domain Adaptation and Few-Shot Learning",
+          "score": 0.8276000022888184,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1702",
+            "display_name": "Artificial Intelligence"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10036",
+          "display_name": "Advanced Neural Network Applications",
+          "score": 0.13220000267028809,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1707",
+            "display_name": "Computer Vision and Pattern Recognition"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11714",
+          "display_name": "Multimodal Machine Learning Applications",
+          "score": 0.018699999898672104,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1707",
+            "display_name": "Computer Vision and Pattern Recognition"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/dinov2",
+          "display_name": "DINOv2",
+          "score": 0.8550000190734863
+        },
+        {
+          "id": "https://openalex.org/keywords/self-supervised-pretraining",
+          "display_name": "self-supervised pre-training",
+          "score": 0.7710000276565552
+        },
+        {
+          "id": "https://openalex.org/keywords/vision-transformer",
+          "display_name": "vision transformer",
+          "score": 0.46000000834465027
+        },
+        {
+          "id": "https://openalex.org/keywords/foundation-models",
+          "display_name": "foundation models",
+          "score": 0.4860000014305115
+        },
+        {
+          "id": "https://openalex.org/keywords/knowledge-distillation",
+          "display_name": "knowledge distillation",
+          "score": 0.8629999756813049
+        },
+        {
+          "id": "https://openalex.org/keywords/large-scale-training",
+          "display_name": "large-scale training",
+          "score": 0.3840000033378601
+        },
+        {
+          "id": "https://openalex.org/keywords/image-classification-benchmark",
+          "display_name": "image classification benchmark",
+          "score": 0.33500000834465027
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C41008148",
+          "wikidata": "https://www.wikidata.org/wiki/Q21198",
+          "display_name": "Computer science",
+          "level": 0,
+          "score": 0.8256969451904297
+        },
+        {
+          "id": "https://openalex.org/C43521106",
+          "wikidata": "https://www.wikidata.org/wiki/Q2165493",
+          "display_name": "Pipeline (software)",
+          "level": 2,
+          "score": 0.7712859511375427
+        },
+        {
+          "id": "https://openalex.org/C154945302",
+          "wikidata": "https://www.wikidata.org/wiki/Q11660",
+          "display_name": "Artificial intelligence",
+          "level": 1,
+          "score": 0.6360805034637451
+        },
+        {
+          "id": "https://openalex.org/C119857082",
+          "wikidata": "https://www.wikidata.org/wiki/Q2539",
+          "display_name": "Machine learning",
+          "level": 1,
+          "score": 0.6331110000610352
+        },
+        {
+          "id": "https://openalex.org/C2778755073",
+          "wikidata": "https://www.wikidata.org/wiki/Q10858537",
+          "display_name": "Scale (ratio)",
+          "level": 2,
+          "score": 0.4723076820373535
+        },
+        {
+          "id": "https://openalex.org/C51632099",
+          "wikidata": "https://www.wikidata.org/wiki/Q3985153",
+          "display_name": "Training set",
+          "level": 2,
+          "score": 0.4246309995651245
+        },
+        {
+          "id": "https://openalex.org/C115961682",
+          "wikidata": "https://www.wikidata.org/wiki/Q860623",
+          "display_name": "Image (mathematics)",
+          "level": 2,
+          "score": 0.42085781693458557
+        },
+        {
+          "id": "https://openalex.org/C62520636",
+          "wikidata": "https://www.wikidata.org/wiki/Q944",
+          "display_name": "Quantum mechanics",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C199360897",
+          "wikidata": "https://www.wikidata.org/wiki/Q9143",
+          "display_name": "Programming language",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C121332964",
+          "wikidata": "https://www.wikidata.org/wiki/Q413",
+          "display_name": "Physics",
+          "level": 0,
+          "score": 0.0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 3,
+      "locations": [
+        {
+          "id": "pmh:oai:jmlr.org:tmlr/a68SUt6zFt",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://openreview.net/pdf?id=a68SUt6zFt",
+          "pdf_url": "https://openreview.net/pdf?id=a68SUt6zFt",
+          "source": {
+            "id": "https://openalex.org/S4393919742",
+            "display_name": "Transactions on machine learning research",
+            "issn_l": "2835-8856",
+            "issn": [
+              "2835-8856"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "doaj",
+              "jufo-1",
+              "norway-1",
+              "oarl",
+              "vabb-shw"
+            ],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Transactions on Machine Learning Research",
+          "raw_type": "info:eu-repo/semantics/article"
+        },
+        {
+          "id": "pmh:oai:arXiv.org:2304.07193",
+          "doi": "https://doi.org/10.48550/arxiv.2304.07193",
+          "is_oa": true,
+          "landing_page_url": "http://arxiv.org/abs/2304.07193",
+          "pdf_url": "https://arxiv.org/pdf/2304.07193",
+          "source": {
+            "id": "https://openalex.org/S4306400194",
+            "display_name": "arXiv",
+            "issn_l": "2331-8422",
+            "issn": [
+              "2331-8422"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I4402554005",
+            "host_organization_name": "arXiv",
+            "host_organization_lineage": [
+              "https://openalex.org/I4402554005"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "text"
+        },
+        {
+          "id": "pmh:oai:HAL:hal-04376640v1",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://hal.science/hal-04376640",
+          "pdf_url": "https://hal.science/hal-04376640v1/file/2304.07193.pdf",
+          "source": {
+            "id": "https://openalex.org/S4306402512",
+            "display_name": "HAL",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I4405252976",
+            "host_organization_name": "Centre pour la Communication Scientifique Directe",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405252976"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "ISSN: 2835-8856",
+          "raw_type": "info:eu-repo/semantics/article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "pmh:oai:jmlr.org:tmlr/a68SUt6zFt",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://openreview.net/pdf?id=a68SUt6zFt",
+        "pdf_url": "https://openreview.net/pdf?id=a68SUt6zFt",
+        "source": {
+          "id": "https://openalex.org/S4393919742",
+          "display_name": "Transactions on machine learning research",
+          "issn_l": "2835-8856",
+          "issn": [
+            "2835-8856"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "doaj",
+            "jufo-1",
+            "norway-1",
+            "oarl",
+            "vabb-shw"
+          ],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Transactions on Machine Learning Research",
+        "raw_type": "info:eu-repo/semantics/article"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [
+        {
+          "id": "https://openalex.org/G1041279674",
+          "display_name": "MIAI @ Grenoble Alpes",
+          "funder_award_id": "ANR-19-P3IA-0003",
+          "funder_id": "https://openalex.org/F4320320883",
+          "funder_display_name": "Agence Nationale de la Recherche"
+        },
+        {
+          "id": "https://openalex.org/G3392107776",
+          "display_name": "Reconciling Classical and Modern (Deep) Machine Learning for Real-World Applications",
+          "funder_award_id": "101087696",
+          "funder_id": "https://openalex.org/F4320338453",
+          "funder_display_name": "HORIZON EUROPE European Research Council"
+        }
+      ],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320320883",
+          "display_name": "Agence Nationale de la Recherche",
+          "ror": "https://ror.org/00rbzpz17"
+        },
+        {
+          "id": "https://openalex.org/F4320338453",
+          "display_name": "HORIZON EUROPE European Research Council",
+          "ror": null
+        }
+      ],
+      "has_content": {
+        "pdf": true,
+        "grobid_xml": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W4366208220.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W4366208220.grobid-xml"
+      },
+      "referenced_works_count": 137,
+      "referenced_works": [
+        "https://openalex.org/W12634471",
+        "https://openalex.org/W14333344",
+        "https://openalex.org/W24089286",
+        "https://openalex.org/W125693051",
+        "https://openalex.org/W343636949",
+        "https://openalex.org/W1821462560",
+        "https://openalex.org/W1846799578",
+        "https://openalex.org/W1923184257",
+        "https://openalex.org/W1977295328",
+        "https://openalex.org/W2017814585",
+        "https://openalex.org/W2020308406",
+        "https://openalex.org/W2031489346",
+        "https://openalex.org/W2037227137",
+        "https://openalex.org/W2047643928",
+        "https://openalex.org/W2100031962",
+        "https://openalex.org/W2108598243",
+        "https://openalex.org/W2115579991",
+        "https://openalex.org/W2117539524",
+        "https://openalex.org/W2124509324",
+        "https://openalex.org/W2134670479",
+        "https://openalex.org/W2138011018",
+        "https://openalex.org/W2138621090",
+        "https://openalex.org/W2144796873",
+        "https://openalex.org/W2155904486",
+        "https://openalex.org/W2174726731",
+        "https://openalex.org/W2321533354",
+        "https://openalex.org/W2331143823",
+        "https://openalex.org/W2336509789",
+        "https://openalex.org/W2340897893",
+        "https://openalex.org/W2342877626",
+        "https://openalex.org/W2533598788",
+        "https://openalex.org/W2593864460",
+        "https://openalex.org/W2606347107",
+        "https://openalex.org/W2607510315",
+        "https://openalex.org/W2619947201",
+        "https://openalex.org/W2625366777",
+        "https://openalex.org/W2737258237",
+        "https://openalex.org/W2767621619",
+        "https://openalex.org/W2785325870",
+        "https://openalex.org/W2795296309",
+        "https://openalex.org/W2797977484",
+        "https://openalex.org/W2798991696",
+        "https://openalex.org/W2799269579",
+        "https://openalex.org/W2883725317",
+        "https://openalex.org/W2896457183",
+        "https://openalex.org/W2905631704",
+        "https://openalex.org/W2911925209",
+        "https://openalex.org/W2943152387",
+        "https://openalex.org/W2943527153",
+        "https://openalex.org/W2944828972",
+        "https://openalex.org/W2948223045",
+        "https://openalex.org/W2949845221",
+        "https://openalex.org/W2953937638",
+        "https://openalex.org/W2963113682",
+        "https://openalex.org/W2963166708",
+        "https://openalex.org/W2963341956",
+        "https://openalex.org/W2964309882",
+        "https://openalex.org/W2964700958",
+        "https://openalex.org/W2967065585",
+        "https://openalex.org/W2981852735",
+        "https://openalex.org/W2986405467",
+        "https://openalex.org/W2994536315",
+        "https://openalex.org/W3005680577",
+        "https://openalex.org/W3006439205",
+        "https://openalex.org/W3030163527",
+        "https://openalex.org/W3032816972",
+        "https://openalex.org/W3034213661",
+        "https://openalex.org/W3034363135",
+        "https://openalex.org/W3035058308",
+        "https://openalex.org/W3035060554",
+        "https://openalex.org/W3035305184",
+        "https://openalex.org/W3035524453",
+        "https://openalex.org/W3036224891",
+        "https://openalex.org/W3037492894",
+        "https://openalex.org/W3042608254",
+        "https://openalex.org/W3094502228",
+        "https://openalex.org/W3107364113",
+        "https://openalex.org/W3119786062",
+        "https://openalex.org/W3135367836",
+        "https://openalex.org/W3135715136",
+        "https://openalex.org/W3136635488",
+        "https://openalex.org/W3140832216",
+        "https://openalex.org/W3145450063",
+        "https://openalex.org/W3146927930",
+        "https://openalex.org/W3156891177",
+        "https://openalex.org/W3159481202",
+        "https://openalex.org/W3161438416",
+        "https://openalex.org/W3170863103",
+        "https://openalex.org/W3171007011",
+        "https://openalex.org/W3172942063",
+        "https://openalex.org/W3173814445",
+        "https://openalex.org/W3175466730",
+        "https://openalex.org/W3175937066",
+        "https://openalex.org/W3177096435",
+        "https://openalex.org/W3195577433",
+        "https://openalex.org/W3209532394",
+        "https://openalex.org/W3213836217",
+        "https://openalex.org/W4221145109",
+        "https://openalex.org/W4221155355",
+        "https://openalex.org/W4221167013",
+        "https://openalex.org/W4221167446",
+        "https://openalex.org/W4224058739",
+        "https://openalex.org/W4224308101",
+        "https://openalex.org/W4225957447",
+        "https://openalex.org/W4226002507",
+        "https://openalex.org/W4226067450",
+        "https://openalex.org/W4226069476",
+        "https://openalex.org/W4226369981",
+        "https://openalex.org/W4280496682",
+        "https://openalex.org/W4283170167",
+        "https://openalex.org/W4285604868",
+        "https://openalex.org/W4300089971",
+        "https://openalex.org/W4303647954",
+        "https://openalex.org/W4309584002",
+        "https://openalex.org/W4312234230",
+        "https://openalex.org/W4312442470",
+        "https://openalex.org/W4312777209",
+        "https://openalex.org/W4312875784",
+        "https://openalex.org/W4312891522",
+        "https://openalex.org/W4317942045",
+        "https://openalex.org/W4322718191",
+        "https://openalex.org/W4386065512",
+        "https://openalex.org/W4386071576",
+        "https://openalex.org/W4386075535",
+        "https://openalex.org/W4386076222",
+        "https://openalex.org/W4386076428",
+        "https://openalex.org/W4386076522",
+        "https://openalex.org/W4386083100",
+        "https://openalex.org/W4399938885",
+        "https://openalex.org/W7098911806",
+        "https://openalex.org/W7133185223",
+        "https://openalex.org/W7133224204",
+        "https://openalex.org/W7133225605",
+        "https://openalex.org/W7133227460",
+        "https://openalex.org/W7133239857",
+        "https://openalex.org/W7133250524",
+        "https://openalex.org/W7225213591"
+      ],
+      "related_works": [
+        "https://openalex.org/W3135715136",
+        "https://openalex.org/W4414969304",
+        "https://openalex.org/W2967065585",
+        "https://openalex.org/W4415163121",
+        "https://openalex.org/W3135367836",
+        "https://openalex.org/W3143083666",
+        "https://openalex.org/W7155371480",
+        "https://openalex.org/W7152627110",
+        "https://openalex.org/W3137182587"
+      ],
+      "abstract_inverted_index": {
+        "The": [
+          0
+        ],
+        "recent": [
+          1
+        ],
+        "breakthroughs": [
+          2
+        ],
+        "in": [
+          3,
+          23,
+          35,
+          89,
+          135
+        ],
+        "natural": [
+          4
+        ],
+        "language": [
+          5
+        ],
+        "processing": [
+          6
+        ],
+        "for": [
+          7,
+          19
+        ],
+        "model": [
+          8,
+          94,
+          147
+        ],
+        "pretraining": [
+          9,
+          59,
+          88
+        ],
+        "on": [
+          10,
+          70,
+          176
+        ],
+        "large": [
+          11
+        ],
+        "quantities": [
+          12
+        ],
+        "of": [
+          13,
+          33,
+          91,
+          97,
+          112,
+          129,
+          141,
+          161,
+          178
+        ],
+        "data": [
+          14,
+          73,
+          92
+        ],
+        "have": [
+          15
+        ],
+        "opened": [
+          16
+        ],
+        "the": [
+          17,
+          31,
+          98,
+          106,
+          136,
+          166,
+          179
+        ],
+        "way": [
+          18
+        ],
+        "similar": [
+          20
+        ],
+        "foundation": [
+          21
+        ],
+        "models": [
+          22,
+          27,
+          163
+        ],
+        "computer": [
+          24
+        ],
+        "vision.": [
+          25
+        ],
+        "These": [
+          26
+        ],
+        "could": [
+          28
+        ],
+        "greatly": [
+          29
+        ],
+        "simplify": [
+          30
+        ],
+        "use": [
+          32
+        ],
+        "images": [
+          34
+        ],
+        "any": [
+          36
+        ],
+        "system": [
+          37
+        ],
+        "by": [
+          38
+        ],
+        "producing": [
+          39
+        ],
+        "all-purpose": [
+          40,
+          169
+        ],
+        "visual": [
+          41
+        ],
+        "features,": [
+          42,
+          170
+        ],
+        "i.e.,": [
+          43
+        ],
+        "features": [
+          44,
+          67
+        ],
+        "that": [
+          45,
+          57,
+          164
+        ],
+        "work": [
+          46,
+          55
+        ],
+        "across": [
+          47
+        ],
+        "image": [
+          48,
+          126,
+          182
+        ],
+        "distributions": [
+          49
+        ],
+        "and": [
+          50,
+          81,
+          93,
+          104,
+          124,
+          155,
+          183
+        ],
+        "tasks": [
+          51
+        ],
+        "without": [
+          52
+        ],
+        "finetuning.": [
+          53
+        ],
+        "This": [
+          54
+        ],
+        "shows": [
+          56
+        ],
+        "existing": [
+          58,
+          79
+        ],
+        "methods,": [
+          60,
+          63
+        ],
+        "especially": [
+          61
+        ],
+        "self-supervised": [
+          62,
+          137
+        ],
+        "can": [
+          64
+        ],
+        "produce": [
+          65
+        ],
+        "such": [
+          66
+        ],
+        "if": [
+          68
+        ],
+        "trained": [
+          69
+        ],
+        "enough": [
+          71
+        ],
+        "curated": [
+          72,
+          125
+        ],
+        "from": [
+          74
+        ],
+        "diverse": [
+          75
+        ],
+        "sources.": [
+          76
+        ],
+        "We": [
+          77
+        ],
+        "revisit": [
+          78
+        ],
+        "approaches": [
+          80
+        ],
+        "combine": [
+          82
+        ],
+        "different": [
+          83
+        ],
+        "techniques": [
+          84
+        ],
+        "to": [
+          85,
+          119
+        ],
+        "scale": [
+          86
+        ],
+        "our": [
+          87
+        ],
+        "terms": [
+          90,
+          111,
+          140
+        ],
+        "size.": [
+          95
+        ],
+        "Most": [
+          96
+        ],
+        "technical": [
+          99
+        ],
+        "contributions": [
+          100
+        ],
+        "aim": [
+          101
+        ],
+        "at": [
+          102,
+          108,
+          181
+        ],
+        "accelerating": [
+          103
+        ],
+        "stabilizing": [
+          105
+        ],
+        "training": [
+          107
+        ],
+        "scale.": [
+          109
+        ],
+        "In": [
+          110,
+          139
+        ],
+        "data,": [
+          113,
+          131
+        ],
+        "we": [
+          114,
+          143
+        ],
+        "propose": [
+          115
+        ],
+        "an": [
+          116
+        ],
+        "automatic": [
+          117
+        ],
+        "pipeline": [
+          118
+        ],
+        "build": [
+          120
+        ],
+        "a": [
+          121,
+          145,
+          159
+        ],
+        "dedicated,": [
+          122
+        ],
+        "diverse,": [
+          123
+        ],
+        "dataset": [
+          127
+        ],
+        "instead": [
+          128
+        ],
+        "uncurated": [
+          130
+        ],
+        "as": [
+          132
+        ],
+        "typically": [
+          133
+        ],
+        "done": [
+          134
+        ],
+        "literature.": [
+          138
+        ],
+        "models,": [
+          142
+        ],
+        "train": [
+          144
+        ],
+        "ViT": [
+          146
+        ],
+        "(Dosovitskiy": [
+          148
+        ],
+        "et": [
+          149,
+          173
+        ],
+        "al.,": [
+          150,
+          174
+        ],
+        "2020)": [
+          151
+        ],
+        "with": [
+          152
+        ],
+        "1B": [
+          153
+        ],
+        "parameters": [
+          154
+        ],
+        "distill": [
+          156
+        ],
+        "it": [
+          157
+        ],
+        "into": [
+          158
+        ],
+        "series": [
+          160
+        ],
+        "smaller": [
+          162
+        ],
+        "surpass": [
+          165
+        ],
+        "best": [
+          167
+        ],
+        "available": [
+          168
+        ],
+        "OpenCLIP": [
+          171
+        ],
+        "(Ilharco": [
+          172
+        ],
+        "2021)": [
+          175
+        ],
+        "most": [
+          177
+        ],
+        "benchmarks": [
+          180
+        ],
+        "pixel": [
+          184
+        ],
+        "levels.": [
+          185
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4366208220",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 8636
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 4671
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 1750
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 262
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 2
+        }
+      ],
+      "updated_date": "2026-12-05T11:01:43.913822",
+      "created_date": "2023-04-19T00:00:00"
+    }
+  ],
+  "group_by": []
+}

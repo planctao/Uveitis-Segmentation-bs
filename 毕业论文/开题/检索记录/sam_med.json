@@ -1,0 +1,242 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "TITLE:\"Segment anything in medical images\" OR TITLE_ABS:\"fluorescein angiography\" AND TITLE_ABS:\"segment anything\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 50,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "41767318",
+        "source": "MED",
+        "pmid": "41767318",
+        "pmcid": "PMC12945618",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC12945618"
+          ]
+        },
+        "doi": "10.18240/ijo.2026.03.01",
+        "title": "An intelligent segmentation method for leakage points in central serous chorioretinopathy based on fluorescein angiography images.",
+        "authorString": "Xu JG, Liu YC, Zhou F, Shen JX, Yan ZP, Hu XY, Yang WH.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Xu JG",
+              "lastName": "Xu",
+              "firstName": "Jian-Guo",
+              "initials": "JG",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "College of Mechanical & Electrical Engineering, Nanjing University of Aeronautics & Astronautics, Nanjing 210016, Jiangsu Province, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Liu YC",
+              "lastName": "Liu",
+              "firstName": "Yong-Chi",
+              "initials": "YC",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "College of Mechanical & Electrical Engineering, Nanjing University of Aeronautics & Astronautics, Nanjing 210016, Jiangsu Province, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhou F",
+              "lastName": "Zhou",
+              "firstName": "Fen",
+              "initials": "F",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Affiliated Eye Hospital of Nanjing Medical University, Nanjing 210029, Jiangsu Province, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Shen JX",
+              "lastName": "Shen",
+              "firstName": "Jian-Xin",
+              "initials": "JX",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "College of Mechanical & Electrical Engineering, Nanjing University of Aeronautics & Astronautics, Nanjing 210016, Jiangsu Province, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Yan ZP",
+              "lastName": "Yan",
+              "firstName": "Zhi-Peng",
+              "initials": "ZP",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Affiliated Eye Hospital of Nanjing Medical University, Nanjing 210029, Jiangsu Province, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hu XY",
+              "lastName": "Hu",
+              "firstName": "Xin-Ya",
+              "initials": "XY",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Shenzhen Eye Hospital, Shenzhen Eye Medical Center, Southern Medical University, Shenzhen 518040, Guangdong Province, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Yang WH",
+              "lastName": "Yang",
+              "firstName": "Wei-Hua",
+              "initials": "WH",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7629-0193"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Shenzhen Eye Hospital, Shenzhen Eye Medical Center, Southern Medical University, Shenzhen 518040, Guangdong Province, China."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7629-0193"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "3",
+          "volume": "19",
+          "journalIssueId": 4136617,
+          "dateOfPublication": "2026 ",
+          "monthOfPublication": 0,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "Int J Ophthalmol",
+            "title": "International journal of ophthalmology",
+            "essn": "2227-4898",
+            "issn": "2222-3959",
+            "nlmid": "101553860",
+            "isoabbreviation": "Int J Ophthalmol"
+          },
+          "printPublicationDate": "2026-01-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "421-433",
+        "abstractText": "<h4>Aim</h4>To construct an intelligent segmentation scheme for precise localization of central serous chorioretinopathy (CSC) leakage points, thereby enabling ophthalmologists to deliver accurate laser treatment without navigational laser equipment.<h4>Methods</h4>A dataset with dual labels (point-level and pixel-level) was first established based on fundus fluorescein angiography (FFA) images of CSC and subsequently divided into training (102 images), validation (40 images), and test (40 images) datasets. An intelligent segmentation method was then developed, based on the You Only Look Once version 8 Pose Estimation (YOLOv8-Pose) model and segment anything model (SAM), to segment CSC leakage points. Next, the YOLOv8-Pose model was trained for 200 epochs, and the best-performing model was selected to form the optimal combination with SAM. Additionally, the classic five types of U-Net series models [<i>i.e.</i>, U-Net, recurrent residual U-Net (R2U-Net), attention U-Net (AttU-Net), recurrent residual attention U-Net (R2AttU-Net), and nested U-Net (UNet++)] were initialized with three random seeds and trained for 200 epochs, resulting in a total of 15 baseline models for comparison. Finally, based on the metrics including Dice similarity coefficient (DICE), intersection over union (IoU), precision, recall, precision-recall (PR) curve, and receiver operating characteristic (ROC) curve, the proposed method was compared with baseline models through quantitative and qualitative experiments for leakage point segmentation, thereby demonstrating its effectiveness.<h4>Results</h4>With the increase of training epochs, the mAP50-95, Recall, and precision of the YOLOv8-Pose model showed a significant increase and tended to stabilize, and it achieved a preliminary localization success rate of 90% (<i>i.e.</i>, 36 images) for CSC leakage points in 40 test images. Using manually expert-annotated pixel-level labels as the ground truth, the proposed method achieved outcomes with a DICE of 57.13%, an IoU of 45.31%, a precision of 45.91%, a recall of 93.57%, an area under the PR curve (AUC-PR) of 0.78 and an area under the ROC curve (AUC-ROC) of 0.97, which enables more accurate segmentation of CSC leakage points.<h4>Conclusion</h4>By combining the precise localization capability of the YOLOv8-Pose model with the robust and flexible segmentation ability of SAM, the proposed method not only demonstrates the effectiveness of the YOLOv8-Pose model in detecting keypoint coordinates of CSC leakage points from the perspective of application innovation but also establishes a novel approach for accurate segmentation of CSC leakage points through the \"detect-then-segment\" strategy, thereby providing a potential auxiliary means for the automatic and precise real-time localization of leakage points during traditional laser photocoagulation for CSC.",
+        "affiliation": "College of Mechanical & Electrical Engineering, Nanjing University of Aeronautics & Astronautics, Nanjing 210016, Jiangsu Province, China.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Segmentation",
+            "Central Serous Chorioretinopathy",
+            "Leakage Point",
+            "Segment Anything Model",
+            "You Only Look Once Version 8 Pose Estimation"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.18240/ijo.2026.03.01"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12945618"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12945618?pdf=render"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.18240/ijo.2026.03.01"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2026-03-02",
+        "dateOfCreation": "2026-03-02",
+        "dateOfRevision": "2026-08-13",
+        "electronicPublicationDate": "2026-03-18",
+        "firstPublicationDate": "2026-03-18",
+        "firstIndexDate": "2026-03-02",
+        "fullTextReceivedDate": "2026-03-18",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}
